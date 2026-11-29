@@ -49,4 +49,17 @@ describe('taskLogic', () => {
 
     expect(countCompleted(tasks)).toBe(2);
   });
+
+  it('skapar ingen uppgift om titeln bara är mellanslag', () => {
+    const task = createTask('   ', 'Beskrivning');
+
+    expect(task).toBeNull();
+  });
+
+  it('ändrar ingenting om id:t inte finns', () => {
+    const task = createTask('Se norrsken', 'Åka till Abisko');
+
+    expect(completeTask([task], 'finns-inte')).toEqual([task]);
+    expect(deleteTask([task], 'finns-inte')).toEqual([task]);
+  });
 });

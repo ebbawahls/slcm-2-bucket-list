@@ -41,18 +41,24 @@ function App() {
     logInfo(`Task created: "${newTask.title}"`);
 
     setCreatedCount(createdCount + 1);
+    setTitle('');
+    setDescription('');
   }
 
   function handleComplete(id) {
     const task = tasks.find((task) => task.id === id);
-    updateTasks(completeTask(tasks, id));
-    logInfo(`Task completed: "${task.title}"`);
+    const saved = updateTasks(completeTask(tasks, id));
+    if (saved) {
+      logInfo(`Task completed: "${task.title}"`);
+    }
   }
 
   function handleDelete(id) {
     const task = tasks.find((task) => task.id === id);
-    updateTasks(deleteTask(tasks, id));
-    logInfo(`Task deleted: "${task.title}"`);
+    const saved = updateTasks(deleteTask(tasks, id));
+    if (saved) {
+      logInfo(`Task deleted: "${task.title}"`);
+    }
   }
 
   function toggleIncident() {

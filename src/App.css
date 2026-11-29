@@ -16,6 +16,7 @@
 
 .monitor h2 {
   font-size: 1rem;
+  color: var(--green);
 }
 
 .stat {
