@@ -1,0 +1,153 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 24px;
+  align-items: start;
+}
+
+.monitor {
+  position: sticky;
+  top: 16px;
+  background: white;
+  border: 2px solid var(--black);
+  border-radius: 16px;
+  padding: 4px 16px 16px;
+}
+
+.monitor h2 {
+  font-size: 1rem;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 2px solid var(--light-pink);
+  font-size: 14px;
+}
+
+.stat-number {
+  font-family: 'BBH Sans Bogle', sans-serif;
+  font-size: 1.8rem;
+  color: var(--green);
+}
+
+.monitor button {
+  width: 100%;
+  margin-top: 12px;
+  background: var(--black);
+}
+
+.warning {
+  color: #b00020;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.task-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+input {
+  padding: 10px;
+  border: 2px solid var(--black);
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 12px;
+  background: var(--green);
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.complete {
+  background: var(--pink);
+  color: var(--black);
+}
+
+.delete {
+  background: var(--black);
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 2px solid var(--black);
+  padding: 10px 14px;
+  border-radius: 14px;
+  margin-bottom: 8px;
+}
+
+.task p {
+  margin: 2px 0 0;
+  color: #555;
+  font-size: 13px;
+}
+
+.status {
+  font-size: 11px;
+  font-weight: bold;
+  background: var(--pink);
+  color: var(--black);
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-left: 8px;
+}
+
+.done .status {
+  background: var(--green);
+  color: white;
+}
+
+.done strong {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .monitor {
+    position: static;
+    order: -1;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+}
