@@ -102,6 +102,8 @@ Workflowen kör enhetstester och E2E-tester i två separata jobb vid varje push.
 
 ![GitHub Actions](screenshots/github-actions.png)
 
+![GitHub Actions](screenshots/github-actions-deats.png)
+
 ## Loggning
 
 Loggningen finns i `src/logger.js` och skriver till webbläsarens konsol. Varje rad har en nivå, en tidsstämpel och en beskrivning av händelsen.
